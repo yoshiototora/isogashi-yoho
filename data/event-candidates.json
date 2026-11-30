@@ -1,11 +1,22 @@
 {
-  "researchedAt": "2026-11-29T02:02:05.303Z",
-  "model": "gemini-flash-latest",
+  "researchedAt": "2026-11-30T02:35:59.515Z",
+  "model": "gemini-3.5-flash",
   "months": [
     "2026年11月",
     "2026年12月"
   ],
   "events": [
+    {
+      "name": "NAGASAKI CITY JAZZ",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "start": "10:00",
+      "place": "長崎駅 かもめ広場ほか",
+      "source": "https://nagasaki-city-jazz.com/",
+      "accepted": true
+    },
     {
       "name": "戸石 とらふぐ料理フェア",
       "dates": [
