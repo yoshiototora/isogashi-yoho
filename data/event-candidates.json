@@ -1,22 +1,11 @@
 {
-  "researchedAt": "2026-11-30T02:35:59.515Z",
-  "model": "gemini-3.5-flash",
+  "researchedAt": "2026-12-01T09:50:35.493Z",
+  "model": "gemini-flash-lite-latest",
   "months": [
-    "2026年11月",
-    "2026年12月"
+    "2026年12月",
+    "2027年1月"
   ],
   "events": [
-    {
-      "name": "NAGASAKI CITY JAZZ",
-      "dates": [
-        "2026-11-14",
-        "2026-11-15"
-      ],
-      "start": "10:00",
-      "place": "長崎駅 かもめ広場ほか",
-      "source": "https://nagasaki-city-jazz.com/",
-      "accepted": true
-    },
     {
       "name": "戸石 とらふぐ料理フェア",
       "dates": [
@@ -83,35 +72,7 @@
         "2027-01-28",
         "2027-01-29",
         "2027-01-30",
-        "2027-01-31",
-        "2027-02-01",
-        "2027-02-02",
-        "2027-02-03",
-        "2027-02-04",
-        "2027-02-05",
-        "2027-02-06",
-        "2027-02-07",
-        "2027-02-08",
-        "2027-02-09",
-        "2027-02-10",
-        "2027-02-11",
-        "2027-02-12",
-        "2027-02-13",
-        "2027-02-14",
-        "2027-02-15",
-        "2027-02-16",
-        "2027-02-17",
-        "2027-02-18",
-        "2027-02-19",
-        "2027-02-20",
-        "2027-02-21",
-        "2027-02-22",
-        "2027-02-23",
-        "2027-02-24",
-        "2027-02-25",
-        "2027-02-26",
-        "2027-02-27",
-        "2027-02-28"
+        "2027-01-31"
       ],
       "start": null,
       "kind": "other",
@@ -130,11 +91,94 @@
       ],
       "start": null,
       "kind": "festival",
-      "area": "other",
+      "area": "machinaka",
+      "place": "まちなかのお祭り",
+      "source": "https://www.at-nagasaki.jp/event?st=acs&vw=tile&page=1",
+      "accepted": true
+    },
+    {
+      "name": "七高山めぐり",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10",
+        "2027-01-11",
+        "2027-01-12",
+        "2027-01-13",
+        "2027-01-14",
+        "2027-01-15"
+      ],
+      "start": null,
+      "kind": "ceremony",
+      "area": "machinaka",
       "place": "まちなかのお祭り",
       "source": "https://www.at-nagasaki.jp/event?st=acs&vw=tile&page=1",
       "accepted": false,
-      "reason": "対象の場所ではない"
+      "reason": "お祭りではない"
+    },
+    {
+      "name": "十八親和銀行ニューイヤーコンサート 長崎公演",
+      "dates": [
+        "2027-01-05"
+      ],
+      "start": "18:15",
+      "kind": "show",
+      "place": "ブリックホール",
+      "source": "https://www.brickhall.jp/event/?Month=2701&Facility=1",
+      "accepted": true
+    },
+    {
+      "name": "長崎県立長崎工業高等学校吹奏楽部 第23回定期演奏会",
+      "dates": [
+        "2027-01-09"
+      ],
+      "start": "15:00",
+      "kind": "community",
+      "place": "ブリックホール",
+      "source": "https://www.brickhall.jp/event/?Month=2701&Facility=1",
+      "accepted": false,
+      "reason": "セミナー・発表会など"
+    },
+    {
+      "name": "長崎県立長崎東中学校・高等学校吹奏楽部 ニューイヤーコンサート2027",
+      "dates": [
+        "2027-01-17"
+      ],
+      "start": "14:00",
+      "kind": "community",
+      "place": "ブリックホール",
+      "source": "https://www.brickhall.jp/event/?Month=2701&Facility=1",
+      "accepted": false,
+      "reason": "セミナー・発表会など"
+    },
+    {
+      "name": "坂本冬美コンサート2027～今日から明日へ～",
+      "dates": [
+        "2027-01-18"
+      ],
+      "start": "14:30",
+      "kind": "show",
+      "place": "ブリックホール",
+      "source": "https://www.brickhall.jp/event/?Month=2701&Facility=1",
+      "accepted": true
+    },
+    {
+      "name": "深堀こころこども園 発表会",
+      "dates": [
+        "2027-01-23"
+      ],
+      "start": "13:30",
+      "kind": "community",
+      "place": "ブリックホール",
+      "source": "https://www.brickhall.jp/event/?Month=2701&Facility=1",
+      "accepted": false,
+      "reason": "セミナー・発表会など"
     }
   ]
 }

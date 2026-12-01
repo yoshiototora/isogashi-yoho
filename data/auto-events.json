@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-11-30T02:35:59.515Z",
+  "researchedAt": "2026-12-01T09:50:35.493Z",
   "events": [
     {
       "name": "Global Offshore Wind Summit-Japan 2026（世界洋上風力サミット）",
@@ -201,21 +201,6 @@
       "place": "出島メッセ長崎",
       "spot": "messe",
       "from": "出島メッセ長崎"
-    },
-    {
-      "name": "NAGASAKI CITY JAZZ",
-      "dates": [
-        "2026-11-14",
-        "2026-11-15"
-      ],
-      "start": "10:00",
-      "source": "https://nagasaki-city-jazz.com/",
-      "icon": "live",
-      "expected": 1000,
-      "basis": "来場者数は不明（小規模として計上）",
-      "place": "長崎駅 かもめ広場ほか",
-      "spot": "station",
-      "from": "NAGASAKI CITY JAZZ"
     },
     {
       "name": "長崎ベイサイドマラソン",
