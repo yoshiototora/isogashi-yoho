@@ -1,5 +1,5 @@
 {
-  "researchedAt": "2026-12-03T21:02:34.617Z",
+  "researchedAt": "2026-12-04T10:39:49.464Z",
   "events": [
     {
       "name": "Global Offshore Wind Summit-Japan 2026（世界洋上風力サミット）",
@@ -173,20 +173,6 @@
       "place": "出島メッセ長崎",
       "spot": "messe",
       "from": "出島メッセ長崎"
-    },
-    {
-      "name": "長崎ベイサイドマラソン",
-      "dates": [
-        "2026-11-15"
-      ],
-      "start": "09:00",
-      "source": "https://www.city.nagasaki.lg.jp/page/20104.html",
-      "icon": "event",
-      "expected": 2950,
-      "basis": "2026年の募集定員（ハーフ1,900人、10km 1,050人。1.9kmは含まず）",
-      "place": "長崎水辺の森公園",
-      "spot": "mizube",
-      "from": "長崎ベイサイドマラソン"
     },
     {
       "name": "外国人材つながるフェア",
