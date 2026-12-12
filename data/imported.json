@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T10:47:47.527Z",
+  "fetchedAt": "2026-12-12T10:53:24.456Z",
   "sources": {
     "holidays": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
     "stadiumCity": "https://www.nagasakistadiumcity.com/event/",
@@ -1431,30 +1431,6 @@
   },
   "events": [
     {
-      "id": "stadiumcity-50551",
-      "name": "V・ファーレン長崎 vs 清水エスパルス",
-      "icon": "event",
-      "dates": [
-        "2026-12-05"
-      ],
-      "expected": 19000,
-      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
-      "place": "ピーススタジアム",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
-    {
-      "id": "stadiumcity-42007",
-      "name": "長崎ヴェルカ vs レバンガ北海道",
-      "icon": "event",
-      "dates": [
-        "2026-12-06"
-      ],
-      "expected": 6000,
-      "basis": "ハピネスアリーナの収容人数（約6,000人）",
-      "place": "ハピネスアリーナ",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
-    {
       "id": "stadiumcity-42009",
       "name": "長崎ヴェルカ vs 滋賀レイクス",
       "icon": "event",
@@ -1628,6 +1604,18 @@
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
+      "id": "stadiumcity-59663",
+      "name": "V・ファーレン長崎 vs アビスパ福岡",
+      "icon": "event",
+      "dates": [
+        "2027-02-13"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
       "id": "stadiumcity-42026",
       "name": "長崎ヴェルカ vs 大阪エヴェッサ",
       "icon": "event",
@@ -1652,6 +1640,18 @@
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
+      "id": "stadiumcity-59667",
+      "name": "V・ファーレン長崎 vs 柏レイソル",
+      "icon": "event",
+      "dates": [
+        "2027-02-27"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
       "id": "stadiumcity-42029",
       "name": "長崎ヴェルカ vs 名古屋ダイヤモンドドルフィンズ",
       "icon": "event",
@@ -1661,6 +1661,18 @@
       "expected": 6000,
       "basis": "ハピネスアリーナの収容人数（約6,000人）",
       "place": "ハピネスアリーナ",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59684",
+      "name": "V・ファーレン長崎 vs 水戸ホーリーホック",
+      "icon": "event",
+      "dates": [
+        "2027-03-06"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
@@ -1686,6 +1698,18 @@
       "expected": 6000,
       "basis": "ハピネスアリーナの収容人数（約6,000人）",
       "place": "ハピネスアリーナ",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59686",
+      "name": "V・ファーレン長崎 vs ファジアーノ岡山",
+      "icon": "event",
+      "dates": [
+        "2027-03-20"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
@@ -1725,6 +1749,18 @@
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
+      "id": "stadiumcity-59688",
+      "name": "V・ファーレン長崎 vs ヴィッセル神戸",
+      "icon": "event",
+      "dates": [
+        "2027-04-17"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
       "id": "stadiumcity-42043",
       "name": "長崎ヴェルカ vs 三遠ネオフェニックス",
       "icon": "event",
@@ -1735,6 +1771,54 @@
       "expected": 6000,
       "basis": "ハピネスアリーナの収容人数（約6,000人）",
       "place": "ハピネスアリーナ",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59690",
+      "name": "V・ファーレン長崎 vs ジェフユナイテッド千葉",
+      "icon": "event",
+      "dates": [
+        "2027-04-24"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59692",
+      "name": "V・ファーレン長崎 vs 横浜F・マリノス",
+      "icon": "event",
+      "dates": [
+        "2027-05-04"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59694",
+      "name": "V・ファーレン長崎 vs 鹿島アントラーズ",
+      "icon": "event",
+      "dates": [
+        "2027-05-15"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-59696",
+      "name": "V・ファーレン長崎 vs FC町田ゼルビア",
+      "icon": "event",
+      "dates": [
+        "2027-05-30"
+      ],
+      "expected": 19000,
+      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
+      "place": "ピーススタジアム",
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
