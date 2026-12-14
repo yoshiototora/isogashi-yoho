@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T09:00:00.795Z",
+  "fetchedAt": "2026-12-14T09:20:11.660Z",
   "sources": {
     "holidays": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
     "stadiumCity": "https://www.nagasakistadiumcity.com/event/",
@@ -1430,19 +1430,6 @@
     ]
   },
   "events": [
-    {
-      "id": "stadiumcity-42009",
-      "name": "長崎ヴェルカ vs 滋賀レイクス",
-      "icon": "event",
-      "dates": [
-        "2026-12-12",
-        "2026-12-13"
-      ],
-      "expected": 6000,
-      "basis": "ハピネスアリーナの収容人数（約6,000人）",
-      "place": "ハピネスアリーナ",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
     {
       "id": "stadiumcity-42011",
       "name": "長崎ヴェルカ vs アルティーリ千葉",
