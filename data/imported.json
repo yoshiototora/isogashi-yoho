@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T01:00:23.471Z",
+  "fetchedAt": "2026-12-24T01:09:30.588Z",
   "sources": {
     "holidays": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
     "stadiumCity": "https://www.nagasakistadiumcity.com/event/",
@@ -1431,42 +1431,6 @@
   },
   "events": [
     {
-      "id": "stadiumcity-42011",
-      "name": "長崎ヴェルカ vs アルティーリ千葉",
-      "icon": "event",
-      "dates": [
-        "2026-12-16"
-      ],
-      "expected": 6000,
-      "basis": "ハピネスアリーナの収容人数（約6,000人）",
-      "place": "ハピネスアリーナ",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
-    {
-      "id": "stadiumcity-50553",
-      "name": "V・ファーレン長崎 vs 浦和レッズ",
-      "icon": "event",
-      "dates": [
-        "2026-12-19"
-      ],
-      "expected": 19000,
-      "basis": "今季ホーム5試合の観客数（18,015〜20,489人）の平均",
-      "place": "ピーススタジアム",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
-    {
-      "id": "stadiumcity-58053",
-      "name": "EASL 2026-27シーズングループステージ 長崎ヴェルカVS台北富邦ブレーブス",
-      "icon": "event",
-      "dates": [
-        "2026-12-23"
-      ],
-      "expected": 6000,
-      "basis": "ハピネスアリーナの収容人数（約6,000人）",
-      "place": "ハピネスアリーナ",
-      "source": "https://www.nagasakistadiumcity.com/event/"
-    },
-    {
       "id": "stadiumcity-59065",
       "name": "テクノバフェス2026 in HAPPINESS ARENA",
       "icon": "event",
@@ -1675,6 +1639,18 @@
       "source": "https://www.nagasakistadiumcity.com/event/"
     },
     {
+      "id": "stadiumcity-60119",
+      "name": "TALK&#038;LIVE ザ・ゴールデンステージ produced by Japanet",
+      "icon": "live",
+      "dates": [
+        "2027-03-16"
+      ],
+      "expected": 6000,
+      "basis": "ハピネスアリーナの収容人数（約6,000人）",
+      "place": "ハピネスアリーナ",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
       "id": "stadiumcity-42033",
       "name": "長崎ヴェルカ vs 佐賀バルーナーズ",
       "icon": "event",
@@ -1717,6 +1693,18 @@
       "icon": "event",
       "dates": [
         "2027-04-05"
+      ],
+      "expected": 6000,
+      "basis": "ハピネスアリーナの収容人数（約6,000人）",
+      "place": "ハピネスアリーナ",
+      "source": "https://www.nagasakistadiumcity.com/event/"
+    },
+    {
+      "id": "stadiumcity-60204",
+      "name": "TALK&#038;LIVE ザ・ゴールデンステージ produced by Japanet",
+      "icon": "live",
+      "dates": [
+        "2027-04-11"
       ],
       "expected": 6000,
       "basis": "ハピネスアリーナの収容人数（約6,000人）",
